@@ -1,0 +1,10 @@
+test_dns_failure (test_netpulse.Tests.test_dns_failure) ... ok
+test_http_failure (test_netpulse.Tests.test_http_failure) ... ok
+test_reports (test_netpulse.Tests.test_reports) ... ok
+test_tcp_failure (test_netpulse.Tests.test_tcp_failure) ... ok
+test_up (test_netpulse.Tests.test_up) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.529s
+
+OK
